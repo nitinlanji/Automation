@@ -1,0 +1,32 @@
+{
+	"defaultEnv" : "QA"
+	
+	"enviroment" :
+	{
+	 "QA" : {
+		"browserName" "chrome",
+		"baseUrl" : "https://www.flipkart.com/" ,
+		"userName" : "TestUser" ,
+		"password" : "Test123" 
+	 },
+	 
+	 
+	 	
+	 	  "Stage" : {
+			"browserName" "chrome",
+	 		"baseUrl" : "https://stage-flipkart.com/" ,
+	 		"userName" : "TestUserStage" ,
+	 		"password" : "Test123" 
+	 	 },
+		 
+		 	
+		 	 "prod" :{
+				"browserName" "chrome",
+		 		"baseUrl" : "https://prod-flipkart.com/" ,
+		 		"userName" : "Admin" ,
+		 		"password" : "Test123" 
+			 }
+			 
+	}
+	  
+}
